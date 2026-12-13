@@ -1,9 +1,9 @@
 class Axe < Formula
   desc "CLI tool for interacting with iOS Simulators via accessibility and HID APIs"
   homepage "https://github.com/cameroncooke/AXe"
-  url "https://github.com/cameroncooke/AXe/releases/download/staging-main-202-6a592dd/AXe-macOS-homebrew-staging-main-202-6a592dd.tar.gz"
-  version "0.0.0-staging.202"
-  sha256 "58f571c276a396542a7a100496082a78f63222ae8a1af3fdc2ceab73478edc16"
+  url "https://github.com/cameroncooke/AXe/releases/download/staging-main-203-a38cf43/AXe-macOS-homebrew-staging-main-203-a38cf43.tar.gz"
+  version "0.0.0-staging.203"
+  sha256 "759b1447c910cd88a601622e8075e610a5f868f4b0571c35a021ecfa9df1b61d"
   license "GPL-3.0-only"
 
   depends_on macos: :sonoma
